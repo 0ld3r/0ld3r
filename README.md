@@ -9,9 +9,9 @@ I write software, and I build the networks and servers it runs on.
 
 ### Projects
 
-<img src="icons/backgroundcheck.png" width="64" align="left" alt="">
+<img src="icons/wardflare.png" width="64" align="left" alt="">
 
-**[BackgroundCheck](https://github.com/0ld3r/BackgroundCheck)**<br>A Mac menu bar app that tells you when something starts running by itself. [Download](https://github.com/0ld3r/BackgroundCheck/releases/latest)
+**[Wardflare](https://github.com/0ld3r/Wardflare)**<br>A Mac menu bar app that tells you when something starts running by itself. [Download](https://github.com/0ld3r/Wardflare/releases/latest)
 
 <br clear="left">
 
