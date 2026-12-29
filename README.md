@@ -11,7 +11,7 @@ I write software, and I build the networks and servers it runs on.
 
 <img src="icons/backgroundcheck.png" width="64" align="left" alt="">
 
-**BackgroundCheck**<br>A Mac menu bar app that tells you when something starts running by itself. Coming soon.
+**[BackgroundCheck](https://github.com/0ld3r/BackgroundCheck)**<br>A Mac menu bar app that tells you when something starts running by itself. [Download](https://github.com/0ld3r/BackgroundCheck/releases/latest)
 
 <br clear="left">
 
