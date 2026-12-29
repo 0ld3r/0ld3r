@@ -12,3 +12,11 @@ I write software, and I build the networks and servers it runs on.
 <img src="icons/backgroundcheck.png" width="64" align="left" alt="">
 
 **BackgroundCheck**<br>A Mac menu bar app that tells you when something starts running by itself. Coming soon.
+
+<br clear="left">
+
+### Support
+
+Some of my apps are free and some have Pro features. If a free one is useful to you, you can sponsor the work.
+
+<a href="https://github.com/sponsors/0ld3r"><img src="icons/sponsor.svg" width="150" alt="Sponsor 0ld3r on GitHub"></a>
