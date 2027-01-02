@@ -1,6 +1,6 @@
 ### Hi, I'm Olli
 
-I write software, and I build the networks and servers it runs on.
+I write software, and I build the networks and servers it runs on. My apps and a way to write to me are at **[0ld3r.dev](https://0ld3r.dev/)**.
 
 - **Software:** TypeScript, Python, Swift, JavaScript, Bash, SQL. Mac and iPhone apps in SwiftUI, web apps and sites.
 - **Networks:** segmentation and VLANs, firewalls, VPN, DNS, Wi-Fi.
